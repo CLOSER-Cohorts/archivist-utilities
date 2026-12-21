@@ -342,11 +342,12 @@
                 columnsRequiredForTvMappings,
                 `${datasetPrefix}_tv.txt`)
 
-              !!tvLinkURL['downloadLink'] && addLinkToNewDiv(tvLinkURL,
+              !!tvLinkURL['downloadLink'] && addLinkToNewDiv(
+                tvLinkURL['downloadLink'],
                 `${datasetPrefix}_tv.txt`,
                 `${datasetPrefix}_tv.txt`,
-                `tv${datasetPrefix.replaceAll("_", "-")}`)
-
+                `tv${datasetPrefix.replaceAll("_", "-")}`
+              )
               if (!Object.keys(tvLinkURL).length)
 
                 issuesWithTvData = flagEmptyMappingsFile(issuesWithTvData, 'noDataForDatasetPrefix', datasetPrefix)
