@@ -376,7 +376,8 @@
                 `${questionnairePrefix}_tq.txt`,
                 { 'questionnaire prefix': '_ccs01' })
 
-              !!tqLinkURL['downloadLink'] && addLinkToNewDiv(tqLinkURL,
+              !!tqLinkURL['downloadLink'] && addLinkToNewDiv(
+                tqLinkURL['downloadLink'],
                 `${questionnairePrefix}_tq.txt`,
                 `${questionnairePrefix}_tq.txt`,
                 `tq${questionnairePrefix.replaceAll("_", "-")}`)
@@ -392,7 +393,8 @@
                 `${questionnairePrefix}_qv.txt`,
                 { 'questionnaire prefix': '_ccs01' })
 
-              !!qvLinkURL['downloadLink'] && addLinkToNewDiv(qvLinkURL,
+              !!qvLinkURL['downloadLink'] && addLinkToNewDiv(
+                qvLinkURL['downloadLink'],
                 `${questionnairePrefix}_qv.txt`,
                 `${questionnairePrefix}_qv.txt`,
                 `qv${questionnairePrefix.replaceAll("_", "-")}`)
@@ -450,7 +452,8 @@
                 columnsRequiredForDvMappings,
                 `${datasetPrefix}_dv.txt`)
 
-              !!dvLinkURL['downloadLink'] && addLinkToNewDiv(dvLinkURL,
+              !!dvLinkURL['downloadLink'] && addLinkToNewDiv(
+                dvLinkURL['downloadLink'],
                 `${datasetPrefix}_dv.txt`,
                 `${datasetPrefix}_dv.txt`,
                 `dv${datasetPrefix.replaceAll("_", "-")}`)
